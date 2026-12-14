@@ -30,7 +30,7 @@ The firmware reads PA2 in a loop. If it is high, rain is detected: PA1 goes low 
 
 ## Requirements
 
-- [Proteus](https://www.labcenter.com/) (the project was saved with 8.15)
+- [Proteus](https://www.labcenter.com/) 9 or newer (the project was saved with Proteus 9)
 - [Keil µVision](https://www.keil.com/) only if you want to rebuild the firmware. The compiled `.hex` is already included.
 
 ## Install the rain sensor library
@@ -40,10 +40,11 @@ Proteus has no rain sensor, so the project uses a third-party model from [The En
 1. Close Proteus.
 2. Copy **all three files** from `proteus-libraries/` (`RainSensorsTEP.LIB`, `.IDX` and `.HEX`) into the Proteus library folder. It is usually:
    ```
-   C:\ProgramData\Labcenter Electronics\Proteus 8 Professional\LIBRARY
+   C:\ProgramData\Labcenter Electronics\Proteus 9 Professional\Library
    ```
    `ProgramData` is hidden in File Explorer; type the path in the address bar. Your folder name may differ by version, and you need administrator permission to copy there.
 3. Start Proteus again.
+4. **Set the sensor's program file.** Open the project, double-click the rain sensor, click the folder icon next to "Program File" and select `RainSensorsTEP.HEX`. Choose the copy you placed in the Proteus library folder, or the one in this project's `proteus-libraries` folder.
 
 ## Run the simulation
 
@@ -51,7 +52,7 @@ Proteus has no rain sensor, so the project uses a third-party model from [The En
 2. Press **Play**. The firmware is loaded from `MDK-ARM/RainDetectionSensor/RainDetectionSensor.hex`.
 3. Click the small test pin next to the sensor to switch between rain (1) and dry (0).
 
-If the sensor is missing or shows an error, the library files are not installed. If the microcontroller shows a program error, check that the `.hex` path is still correct.
+If the sensor is missing, the library files are not installed. If the sensor does nothing, its Program File is not set (see step 4 above). If the microcontroller shows a program error, check that the `.hex` path is still correct.
 
 ## Rebuild the firmware
 
