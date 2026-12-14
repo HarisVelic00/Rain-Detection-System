@@ -21,12 +21,12 @@ flowchart LR
 
 The firmware reads PA2 in a loop. If it is high, rain is detected: PA1 goes low to start the motor and the LCD shows `RAIN DETECTED: Y` and `ROOF CLOSING: Y`. If it is low, PA1 goes high and the LCD shows `N` for both.
 
-| Pin | Connected to |
-| --- | --- |
-| PA1 | Motor and indicator LED (active low) |
-| PA2 | Rain sensor OUT |
-| PB10, PB11 | LCD RS, E |
-| PB12 to PB15 | LCD D4 to D7 |
+| Pin          | Connected to                         |
+| ------------ | ------------------------------------ |
+| PA1          | Motor and indicator LED (active low) |
+| PA2          | Rain sensor OUT                      |
+| PB10, PB11   | LCD RS, E                            |
+| PB12 to PB15 | LCD D4 to D7                         |
 
 ## Requirements
 
@@ -42,7 +42,7 @@ Proteus has no rain sensor, so the project uses a third-party model from [The En
    ```
    C:\ProgramData\Labcenter Electronics\Proteus 9 Professional\Library
    ```
-   `ProgramData` is hidden in File Explorer; type the path in the address bar. Your folder name may differ by version, and you need administrator permission to copy there.
+   `ProgramData` is hidden in File Explorer, type the path in the address bar. Your folder name may differ by version, and you need administrator permission to copy there.
 3. Start Proteus again.
 4. **Set the sensor's program file.** Open the project, double-click the rain sensor, click the folder icon next to "Program File" and select `RainSensorsTEP.HEX`. Choose the copy you placed in the Proteus library folder, or the one in this project's `proteus-libraries` folder.
 
