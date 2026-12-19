@@ -4,10 +4,12 @@ An automatic roof controller simulated in Proteus. When the rain sensor gets wet
 
 Made with Proteus, Keil µVision and STM32CubeMX for the STM32F103C6.
 
-<p align="center">
-  <img src="images/rain.png" width="48%" alt="Rain detected: roof closing">
-  <img src="images/dry.png" width="48%" alt="No rain: roof open">
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="images/rain.png" width="100%" alt="Rain detected: roof closing"><br><sub>Rain detected: roof closing</sub></td>
+    <td width="50%" align="center"><img src="images/dry.png" width="100%" alt="No rain: roof open"><br><sub>No rain: roof open</sub></td>
+  </tr>
+</table>
 
 ## How it works
 
